@@ -2,7 +2,7 @@
 
 Turns a grayscale image into black and white with an adaptive Gaussian threshold.
 
-**More:** https://portfolio-zeta-flame-50.vercel.app/notebooks
+**More:** https://m-abdullah-ab.vercel.app/notebooks
 
 ![Saved output of the notebook](output.png)
 
